@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+
+/* 🌸 DUSTY LAVENDER + SOFT CREAM */
+body{
+  background-color:#f4efff;   /* soft lavender */
+  color:#4a4a6a;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:18px 60px;
+  background:#fdf9ff;   /* soft cream */
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+  z-index:1000;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:600;
+  color:#6a5acd;
+}
+
+.logo span{ color:#b39ddb; }
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#6a5acd;
+}
+
+/* HOME */
+.home{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.profile-box{
+  background:#fff;
+  padding:35px;
+  border-radius:28px;
+  text-align:center;
+  max-width:420px;
+  width:90%;
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* PERFECT CIRCLE PROFILE */
+.profile-circle{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  overflow:hidden;
+  margin:auto;
+  border:3px solid #b39ddb;
+  animation:float 3s infinite;
+}
+
+.profile-circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.home span{ color:#6a5acd; }
+
+.emotion{
+  font-style:italic;
+  margin:10px 0;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 28px;
+  background:#b39ddb;
+  color:white;
+  border-radius:25px;
+  text-decoration:none;
+}
+
+.btn:hover{
+  background:#9575cd;
+}
+
+/* SECTIONS */
+.section{
+  padding:90px 15%;
+  text-align:center;
+}
+
+.section.light{
+  background:#fdf9ff;  /* soft cream */
+}
+
+.section h2{
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.project-card{
+  background:white;
+  padding:22px;
+  border-radius:18px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.project-card:hover{
+  transform:translateY(-6px);
+}
+
+.project-card span{
+  color:#9575cd;
+  font-size:14px;
+}
+
+/* SKILLS */
+.skills span{
+  display:inline-block;
+  background:white;
+  padding:10px 20px;
+  margin:8px;
+  border-radius:18px;
+}
+
+/* CONTACT */
+.contact-form{
+  max-width:400px;
+  margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #d1c4e9;
+}
+
+.contact-form button{
+  width:100%;
+  padding:12px;
+  background:#b39ddb;
+  color:white;
+  border:none;
+  border-radius:20px;
+}
+
+.email{ margin-top:15px; }
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:18px;
+  background:#eae3ff;
+}
+
+/* ANIMATION */
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-6px);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+  .section{
+    padding:80px 8%;
+  }
+}
